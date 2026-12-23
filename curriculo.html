@@ -16,8 +16,8 @@
   --ink: #17212b;
   --muted: #56636f;
   --line: #d5dbe0;
-  --accent: #1f6b4e;
-  --accent-soft: #edf5f0;
+  --accent: #2158a8;
+  --accent-soft: #edf3fb;
   --font-display: "Archivo", "Segoe UI", Arial, sans-serif;
   --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
   --font-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
@@ -26,12 +26,12 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0f151b; --paper: #161e26; --ink: #e4e9ee; --muted: #9aa7b3;
-    --line: #2b3742; --accent: #7fd0ab; --accent-soft: #18302a; color-scheme: dark;
+    --line: #2b3742; --accent: #8db8f2; --accent-soft: #1a2c47; color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0f151b; --paper: #161e26; --ink: #e4e9ee; --muted: #9aa7b3;
-  --line: #2b3742; --accent: #7fd0ab; --accent-soft: #18302a; color-scheme: dark;
+  --line: #2b3742; --accent: #8db8f2; --accent-soft: #1a2c47; color-scheme: dark;
 }
 
 * { box-sizing: border-box; }
@@ -188,7 +188,7 @@ ul.tasks li::marker { color: var(--accent); }
 @media print {
   @page { size: A4; margin: 12mm; }
   :root, :root[data-theme="dark"] {
-    --bg: #fff; --paper: #fff; --ink: #17212b; --muted: #4a5662; --line: #cfd6dc; --accent: #1f6b4e; --accent-soft: #edf5f0; color-scheme: light;
+    --bg: #fff; --paper: #fff; --ink: #17212b; --muted: #4a5662; --line: #cfd6dc; --accent: #2158a8; --accent-soft: #edf3fb; color-scheme: light;
   }
   body { padding: 0; font-size: 9.6pt; line-height: 1.38; }
   ul.tasks li { margin-bottom: 2px; }
