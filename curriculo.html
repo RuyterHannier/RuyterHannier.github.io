@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ruyter Hannier · Currículo</title>
+<meta name="description" content="Currículo de Ruyter Hannier, Analista de Sistemas de RH Sênior com experiência em folha de pagamento e eSocial.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: cabeçalho em forma de carimbo de prancha técnica; abaixo, coluna principal (resumo + experiência) e coluna lateral (formação, habilidades, idiomas). */
+:root {
+  --bg: #f6f7f8;
+  --paper: #ffffff;
+  --ink: #17212b;
+  --muted: #56636f;
+  --line: #d5dbe0;
+  --accent: #1f6b4e;
+  --accent-soft: #edf5f0;
+  --font-display: "Archivo", "Segoe UI", Arial, sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, "Courier New", monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --paper: #161e26; --ink: #e4e9ee; --muted: #9aa7b3;
+    --line: #2b3742; --accent: #7fd0ab; --accent-soft: #18302a; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --paper: #161e26; --ink: #e4e9ee; --muted: #9aa7b3;
+  --line: #2b3742; --accent: #7fd0ab; --accent-soft: #18302a; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 56px;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.sheet {
+  max-width: 1040px;
+  margin: 0 auto;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+/* Cabeçalho */
+.head {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  border-bottom: 2px solid var(--ink);
+}
+.head-main { padding: 36px 40px 32px; min-width: 0; }
+.eyebrow {
+  font: 500 0.75rem/1 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+h1 {
+  font: 700 clamp(2rem, 5vw, 3rem)/1.05 var(--font-display);
+  letter-spacing: -0.01em;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+.role { font-size: 1.2rem; color: var(--muted); margin: 0 0 22px; }
+.role strong { color: var(--ink); font-weight: 600; }
+.contacts {
+  display: flex; flex-wrap: wrap; gap: 8px 22px;
+  list-style: none; margin: 0; padding: 0;
+  font-size: 0.98rem;
+}
+.contacts li { display: flex; align-items: center; gap: 8px; }
+.contacts svg { width: 16px; height: 16px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; }
+.contacts a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+.contacts a:hover { border-bottom-color: var(--accent); }
+
+/* Carimbo (title block) */
+.stamp {
+  border-left: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: auto auto;
+  align-content: stretch;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  min-width: 270px;
+}
+.stamp div { padding: 10px 16px; border-bottom: 1px solid var(--line); }
+.stamp div:nth-child(odd) { color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; border-right: 1px solid var(--line); }
+.stamp div:nth-last-child(-n+2) { border-bottom: 0; }
+.stamp .btn-cell { grid-column: 1 / -1; border-right: 0; padding: 14px 16px; text-transform: none; letter-spacing: 0; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%;
+  font: 600 0.95rem/1 var(--font-body);
+  background: var(--accent); color: var(--paper);
+  padding: 12px 16px; text-decoration: none; border-radius: 2px;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+/* Corpo */
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+}
+.main { padding: 36px 40px 40px; min-width: 0; }
+.side { padding: 36px 32px 40px; border-left: 1px solid var(--line); background: var(--accent-soft); min-width: 0; }
+section + section { margin-top: 36px; }
+h2 {
+  font: 600 0.8rem/1 var(--font-mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+p { margin: 0 0 12px; max-width: 65ch; }
+
+.objective {
+  border-left: 3px solid var(--accent);
+  padding: 4px 0 4px 16px;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* Experiência */
+.company + .company { margin-top: 30px; }
+.company-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; align-items: baseline; margin-bottom: 14px; }
+.company-name { font: 700 1.25rem/1.2 var(--font-display); margin: 0; }
+.company-meta { font: 400 0.82rem/1.3 var(--font-mono); color: var(--muted); }
+.job { position: relative; padding-left: 22px; }
+.job::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: -14px; width: 1px; background: var(--line); }
+.job:last-child::before { bottom: 0; }
+.job::after { content: ""; position: absolute; left: 0; top: 6px; width: 9px; height: 9px; border: 2px solid var(--accent); background: var(--paper); border-radius: 50%; }
+.job + .job { margin-top: 22px; }
+.job h4 { font: 600 1.08rem/1.3 var(--font-body); margin: 0 0 2px; }
+.job-when { font: 400 0.82rem/1.4 var(--font-mono); color: var(--muted); margin: 0 0 8px; }
+.job p { color: var(--muted); }
+ul.tasks { margin: 0; padding-left: 18px; }
+ul.tasks li { margin-bottom: 4px; max-width: 65ch; }
+ul.tasks li::marker { color: var(--accent); }
+
+/* Lateral */
+.edu + .edu { margin-top: 18px; }
+.edu h3 { font: 600 1.02rem/1.3 var(--font-body); margin: 0; }
+.edu .where { font-size: 0.95rem; color: var(--muted); margin: 2px 0 0; }
+.edu .when { font: 400 0.78rem/1.4 var(--font-mono); color: var(--muted); margin: 2px 0 0; }
+.edu .badge { display: inline-block; margin-top: 6px; font: 500 0.72rem/1 var(--font-mono); padding: 5px 8px; background: var(--accent); color: var(--paper); border-radius: 2px; letter-spacing: 0.04em; }
+.edu ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.93rem; color: var(--muted); }
+
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 0.98rem; }
+.list li { padding-left: 14px; position: relative; }
+.list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 1px; background: var(--accent); }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.tags li { font: 500 0.8rem/1 var(--font-mono); padding: 7px 9px; border: 1px solid var(--line); background: var(--paper); border-radius: 2px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0; font-size: 0.98rem; }
+.kv dt { font-weight: 600; }
+.kv dd { margin: 0; color: var(--muted); }
+
+.foot { max-width: 1040px; margin: 16px auto 0; font: 400 0.75rem/1.4 var(--font-mono); color: var(--muted); text-align: right; }
+
+@media (max-width: 860px) {
+  .head { grid-template-columns: 1fr; }
+  .stamp { border-left: 0; border-top: 1px solid var(--line); min-width: 0; }
+  .body { grid-template-columns: 1fr; }
+  .side { border-left: 0; border-top: 1px solid var(--line); }
+}
+@media (max-width: 520px) {
+  body { padding-block: 16px 32px; }
+  .head-main, .main, .side { padding-left: 20px; padding-right: 20px; }
+  .head-main { padding-top: 28px; }
+}
+
+@media print {
+  @page { size: A4; margin: 12mm; }
+  :root, :root[data-theme="dark"] {
+    --bg: #fff; --paper: #fff; --ink: #17212b; --muted: #4a5662; --line: #cfd6dc; --accent: #1f6b4e; --accent-soft: #edf5f0; color-scheme: light;
+  }
+  body { padding: 0; font-size: 9.6pt; line-height: 1.38; }
+  ul.tasks li { margin-bottom: 2px; }
+  .sheet { border: 0; max-width: none; }
+  .head { grid-template-columns: 1fr auto; }
+  .head-main { padding: 0 16px 14px 0; }
+  .stamp { min-width: 230px; border-top: 0; border-left: 1px solid var(--line); }
+  .side { border-top: 0; border-left: 1px solid var(--line); }
+  .btn-cell, .foot { display: none !important; }
+  .body { grid-template-columns: minmax(0, 1fr) 62mm; }
+  .main { padding: 16px 18px 0 0; }
+  .side { padding: 16px 0 0 14px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  section + section { margin-top: 18px; }
+  .company + .company { margin-top: 16px; }
+  .job + .job { margin-top: 12px; }
+  h1 { font-size: 24pt; }
+  .role { font-size: 12pt; margin-bottom: 12px; }
+  .contacts a { border: 0; }
+  .job, .edu { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+
+<main class="sheet">
+  <header class="head">
+    <div class="head-main">
+      <p class="eyebrow">Currículo · Goiânia, GO</p>
+      <h1>Ruyter Hannier</h1>
+      <p class="role"><strong>Folha de pagamento e eSocial</strong> · Analista de Sistemas de RH Sênior</p>
+      <ul class="contacts">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <a href="tel:+5562981701763">(62) 98170-1763</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <a href="mailto:ruyterhannier@gmail.com">ruyterhannier@gmail.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-5M16 16v-3a2 2 0 0 0-4 0"/></svg>
+          <a href="https://www.linkedin.com/in/ruyterhannier" target="_blank" rel="noopener">linkedin.com/in/ruyterhannier</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+          <a href="https://ruyterhannier.github.io" target="_blank" rel="noopener">ruyterhannier.github.io</a>
+        </li>
+      </ul>
+    </div>
+    <div class="stamp" aria-label="Resumo rápido">
+      <div>Objetivo</div><div>Departamento Pessoal</div>
+      <div>Folha e RH</div><div>5 anos</div>
+      <div>Pós</div><div>Dep. Pessoal</div>
+      <div>Local</div><div>Goiânia, GO</div>
+      <div>CNH</div><div>Categoria B</div>
+      <div class="btn-cell">
+        <a class="btn" href="curriculo-ruyter-hannier.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>
+          Baixar currículo em PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="body">
+    <div class="main">
+      <section>
+        <h2>Objetivo</h2>
+        <p class="objective">Atuar como Analista de Departamento Pessoal, com foco em folha de pagamento, eSocial e melhoria de processos.</p>
+      </section>
+
+      <section>
+        <h2>Resumo profissional</h2>
+        <p>Analista de Sistemas de RH Sênior, com 5 anos de experiência em sistemas de RH e folha de pagamento para a gestão pública. Participei de 7 implantações em prefeituras e atuo diretamente no fechamento da folha do município nos 3 primeiros meses de implantação. Também dou curso de eSocial e ensino as equipes a fazer os envios e a conferir a folha.</p>
+        <p>Formado em Gestão de Recursos Humanos, com pós-graduação em Departamento Pessoal e MBA em Gestão de Talentos. Uso SQL e Inteligência Artificial para melhorar conferências e processos.</p>
+      </section>
+
+      <section>
+        <h2>Experiência profissional</h2>
+
+        <article class="company">
+          <div class="company-head">
+            <h3 class="company-name">Megasoft Informática</h3>
+            <span class="company-meta">Goiânia, GO · desde Dez/2021</span>
+          </div>
+
+          <div class="job">
+            <h4>Analista de Sistemas de Recursos Humanos · Sênior</h4>
+            <p class="job-when">Fev/2024 – atual · Híbrido</p>
+            <ul class="tasks">
+              <li>Fechamento da folha de pagamento dos municípios nos 3 primeiros meses de implantação do sistema.</li>
+              <li>Conferência da folha, análise de inconsistências, identificação da causa e correção.</li>
+              <li>Curso de eSocial para a gestão pública e orientação às equipes de RH no envio dos eventos.</li>
+              <li>Participação em 7 implantações de sistemas de RH e folha em prefeituras, do levantamento de requisitos ao treinamento.</li>
+              <li>Mais de 30 relatórios em SQL para consulta e conferência de dados.</li>
+              <li>Responsável pela implantação de Inteligência Artificial no módulo de RH, junto ao departamento de Inovação.</li>
+              <li>Mais de 750 correções e 93 melhorias identificadas e realizadas no sistema desde 2021.</li>
+              <li>Mais de 30 lives técnicas, com cerca de 120 participantes cada, e treinamentos para clientes.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h4>Analista de Sistemas de RH · Pleno</h4>
+            <p class="job-when">Ago/2022 – Jan/2024 · Híbrido</p>
+            <ul class="tasks">
+              <li>Suporte especializado em RH e folha para a gestão pública.</li>
+              <li>Análise e resolução de demandas técnicas e funcionais.</li>
+              <li>Análise de processos e identificação de oportunidades de melhoria.</li>
+            </ul>
+          </div>
+
+          <div class="job">
+            <h4>Estagiário de gestão</h4>
+            <p class="job-when">Dez/2021 – Ago/2022 · Meio período</p>
+            <ul class="tasks">
+              <li>Atendimento a clientes no suporte funcional de sistemas de RH.</li>
+              <li>Apoio na configuração e parametrização de sistemas de folha e benefícios.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="company">
+          <div class="company-head">
+            <h3 class="company-name">Vérttice 3D</h3>
+            <span class="company-meta">Goiânia, GO · desde Ago/2026</span>
+          </div>
+          <div class="job">
+            <h4>Fundador · Loja de impressão 3D</h4>
+            <ul class="tasks">
+              <li>Gestão de pedidos, estoque, custos e produção da loja própria.</li>
+              <li>Criação, com apoio de IA, do sistema de gestão da loja.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="company">
+          <div class="company-head">
+            <h3 class="company-name">Talibã Hookah Lounge</h3>
+            <span class="company-meta">Ago/2017 – Mar/2021</span>
+          </div>
+          <div class="job">
+            <h4>Gerente de Bar</h4>
+            <ul class="tasks">
+              <li>Gestão completa da equipe: recrutamento, treinamento, pagamentos e escalas.</li>
+              <li>Controle de estoque, atendimento e melhorias na operação.</li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <aside class="side">
+      <section>
+        <h2>Formação acadêmica</h2>
+        <div class="edu">
+          <h3>Pós-graduação em Departamento Pessoal</h3>
+          <p class="where">Faculdade Delta</p>
+          <p class="when">2021 – 2022</p>
+          <ul>
+            <li>Legislação trabalhista</li>
+            <li>Folha de pagamento e benefícios</li>
+            <li>Processos administrativos</li>
+          </ul>
+        </div>
+        <div class="edu">
+          <h3>MBA em Gestão de Talentos</h3>
+          <p class="where">Faculdade Delta</p>
+          <p class="when">2021 – 2022</p>
+        </div>
+        <div class="edu">
+          <h3>Graduação em Gestão de Recursos Humanos</h3>
+          <p class="where">Faculdade Delta</p>
+          <p class="when">2020 – 2021</p>
+        </div>
+        <div class="edu">
+          <h3>Engenharia Civil</h3>
+          <p class="where">IPOG</p>
+          <p class="when">Em andamento</p>
+        </div>
+        </section>
+
+      <section>
+        <h2>Habilidades</h2>
+        <ul class="list">
+          <li>Conferência e fechamento de folha</li>
+          <li>eSocial</li>
+          <li>Implantação e parametrização de sistemas de folha</li>
+          <li>Análise de inconsistências e de causas</li>
+          <li>Legislação trabalhista</li>
+          <li>Relatórios em SQL</li>
+          <li>Automação e IA aplicadas ao RH</li>
+          <li>Treinamentos e comunicação clara</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Softwares</h2>
+        <ul class="tags">
+          <li>Sistemas de folha</li>
+          <li>SQL</li>
+          <li>Excel · intermediário</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Idiomas</h2>
+        <dl class="kv">
+          <dt>Português</dt><dd>Nativo</dd>
+          <dt>Inglês</dt><dd>Intermediário (cursando)</dd>
+        </dl>
+      </section>
+    </aside>
+  </div>
+</main>
+
+<p class="foot">Atualizado em dezembro de 2026</p>
+
+</body>
+</html>
